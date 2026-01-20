@@ -27,28 +27,19 @@ https://www.vergiliusproject.com
 ## Structure Definitions
 
 ```cpp
-// ------------------------------------------------------------
-// Minimal PEB structure
-// Source: https://www.vergiliusproject.com/structures/_PEB
-// ------------------------------------------------------------
+
+// Source: https://www.vergiliusproject.com
+
 typedef struct _PEB_MIN {
     UCHAR Padding0[0x18];            // Fields before Ldr
     struct _PEB_LDR_DATA* Ldr;       // Loader data
 } PEB_MIN, *PPEB_MIN;
 
-// ------------------------------------------------------------
-// PEB loader data structure
-// Source: https://www.vergiliusproject.com/structures/_PEB_LDR_DATA
-// ------------------------------------------------------------
 typedef struct _PEB_LDR_DATA {
     UCHAR Padding[0x10];
     LIST_ENTRY InLoadOrderModuleList;
 } PEB_LDR_DATA, *PPEB_LDR_DATA;
 
-// ------------------------------------------------------------
-// Loader data table entry (one per loaded module)
-// Source: https://www.vergiliusproject.com/structures/_LDR_DATA_TABLE_ENTRY
-// ------------------------------------------------------------
 typedef struct _LDR_DATA_TABLE_ENTRY {
     LIST_ENTRY InLoadOrderLinks;
     LIST_ENTRY InMemoryOrderLinks;
