@@ -1,3 +1,6 @@
+UPDATED POST: https://www.unknowncheats.me/forum/general-programming-and-reversing/734717-mmu-dll-base-address.html
+MmCopyVirtualMemoryAttaches to process stack so we cannot use it.
+
 # GetDllBase_Direct
 
 Kernel-mode helper for retrieving the base address of a loaded module (DLL / EXE) inside a target process by walking the **PEB loader lists**.
